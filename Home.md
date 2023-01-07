@@ -1,26 +1,26 @@
 # WOTLK PvE Warlock Tips
-### New to Warlock? Check out [Leveling Info](#Leveling-Info) to zoom into the endgame!
+### New to Warlock? Check out [Leveling Info](#leveling-Info) to zoom into the endgame!
 
-### Ready to raid? Check out the [Spec Breadown](#Spec-Breakdown) to get ready to raid!
+### Ready to raid? Check out the [Spec Breadown](#spec-breakdown) to get ready to raid!
 
-### Looking to clear something up? Pop over to the [FAQ](#FAQ)!
+### Looking to clear something up? Pop over to the [FAQ](#faq)!
 #
 ## Overview
 
-## [Affliction](##Affliction-1)
+## [Affliction](#affliction-1)
 > This is the advised leveling specialization, and considered to be one of the top damage specs in WotLK raiding.
 
-> Deals damage primarily through the use of damage over time spells, debuffs and channeled spells while filling with shadow bolts. 
+> Deals damage through the use of damage over time spells, debuffs and channeled spells while filling with shadow bolts. 
 
-## [Demonology](##Demonology-1)
-> This is a desired specialization in a raid environment due to [Demonic Pact](###Demonic-Pact) and it's respectable damage throughput.
+## [Demonology](#demonology-1)
+> This is a desired specialization in a raid environment due to [Demonic Pact](#demonic-Pact) and it's respectable damage throughput.
 
-> Deals damage primarily through the use of various fire and shadow damage spells, Metamorphosis, their felguard and reacting to proc effects.
+> Deals damage through the use of various fire and shadow damage spells, Metamorphosis, their felguard and reacting to proc effects.
 
-## [Destruction](##Destruction-1)
+## [Destruction](#destruction-1)
 > This is considered to be a PvP specialization for the most part, but does reasonably well in a raid environment.
 
-> Deals damage primarily through the use of fire damage spells and reacting to proc effects. 
+> Deals damage through the use of fire damage spells and reacting to proc effects. 
 
 #
 # Spec Breakdown
@@ -69,7 +69,7 @@ All guides provide some sort of value and can have their inaccuracies just as th
 
 That said, the [Wowhead Warlock Guides](https://www.wowhead.com/wotlk/guide/classes/warlock/overview)
 
-[Wowhead Affliction Overview](https://www.wowhead.com/wotlk/guide/classes/warlock/affliction/dps-overview-pve)
+[Wowhead Affliction Overview](https://www.wowhead.com/wotlk/guide/classes/warlock/affliction/dps-overview-pve)  
 
 [Wowhead Demonology Overview](https://www.wowhead.com/wotlk/guide/classes/warlock/demonology/dps-overview-pve)
 
